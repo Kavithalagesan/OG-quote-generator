@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stress Survey • CalmQuotes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page">
+  <main class="card survey-card">
+    <header class="survey-header">
+      <h2>Stress Level Survey</h2>
+      <p class="lead">Rate each statement from <strong>1 (Not at all)</strong> to <strong>5 (Very much)</strong></p>
+    </header>
+
+    <form id="surveyForm" class="survey-form" aria-labelledby="surveyTitle">
+      <!-- Questions will be rendered here by script.js -->
+      <div id="questionsContainer"></div>
+
+      <div class="form-actions">
+        <button type="button" class="btn btn-secondary" id="clearBtn">Clear</button>
+        <button type="submit" class="btn btn-primary">Submit</button>
+      </div>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

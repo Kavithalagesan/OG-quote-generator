@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Result • CalmQuotes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page page-center">
+  <main class="card result-card">
+    <div class="result-header">
+      <h2 id="resultTitle">Your Stress Insight</h2>
+      <p id="resultSub" class="lead"></p>
+    </div>
+
+    <div class="score-pill" id="scorePill">Score: —</div>
+
+    <div class="quote-block">
+      <div class="quote-text" id="quote">Fetching a calming quote...</div>
+      <div class="quote-author" id="author"></div>
+    </div>
+
+    <div class="result-actions">
+      <button class="btn btn-primary" id="newSurvey">Take Again</button>
+      <button class="btn btn-ghost" id="anotherQuote">Another Quote</button>
+    </div>
+
+    <p class="mini">Quotes provided by a public quotes API (no API key).</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
